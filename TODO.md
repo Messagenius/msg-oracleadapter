@@ -4,7 +4,10 @@ The objective is to progressively make the adapter compatible with **Oracle Data
 
 Each milestone is intended to be delivered as a **separate merge request**, executed **one at a time**.
 
-If optimizations or architectural improvements are identified, **they must be documented, not implemented**, unless explicitly requested in Milestone 3.
+If optimizations or architectural improvements are identified, **they must be documented not implemented**, unless explicitly requested in Milestone 3.
+Such optimizations or out of scope tasks, if identified, need to be documented in the following files:
+ - **TODO-Milestone3.md** for the optimizations that are in line with this compatibility refactoring, but not in the milestones 1 and 2
+ - **TODO-Optimizations.md** for the optimizations that are not in the scope of this compatibility refactoring
 
 ---
 
